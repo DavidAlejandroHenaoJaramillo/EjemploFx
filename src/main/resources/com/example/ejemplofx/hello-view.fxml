@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="521.0" prefWidth="691.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ejemplofx.controller.HelloController">
+   <AnchorPane prefHeight="205.0" prefWidth="583.0">
+      <children>
+          <TextField fx:id="txtCourse" layoutX="222.0" layoutY="121.0" prefHeight="26.0" prefWidth="178.0">
+
+    </TextField>
+      
+          <TextField fx:id="txtAge" layoutX="221.0" layoutY="76.0" prefHeight="26.0" prefWidth="178.0">
+
+    </TextField>
+      
+          <TextField fx:id="txtName" layoutX="222.0" layoutY="30.0" prefHeight="26.0" prefWidth="178.0">
+
+    </TextField>
+         <Label layoutX="63.0" layoutY="34.0" text="Ingrese el nombre:" />
+         <Label layoutX="71.0" layoutY="80.0" text="Ingrese la edad:" />
+         <Label layoutX="70.0" layoutY="125.0" text="Ingrese el curso:" />
+         <Button fx:id="btnSaveData" layoutX="521.0" layoutY="76.0" mnemonicParsing="false" text="Save" onAction="#handleButtonActionAddUser" />
+      </children>
+   </AnchorPane>
+   <Label text="Tabla de Usuarios" />
+    <TableView fx:id="tableUsers" prefHeight="313.0" prefWidth="610.0">
+        <columns>
+            <TableColumn fx:id="colName" prefWidth="75.0" text="Nombre" />
+            <TableColumn fx:id="colAge" prefWidth="75.0" text="Edad" />
+            <TableColumn fx:id="colCourse" prefWidth="75.0" text="Curso" />
+        </columns>
+    </TableView>
+</VBox>
